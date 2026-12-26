@@ -1,0 +1,6 @@
+{
+  "name": "Ndralas.dev",
+  "description": "Jasa pembuatan website modern dan responsif untuk UMKM, bisnis, personal portfolio, landing page, dan kebutuhan digital lainnya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
